@@ -1,4 +1,4 @@
-# 👑 National Princess Day Surprise
+# 👑 This is for my princess
 
 <div align="center">
 
@@ -8,7 +8,7 @@
 
 </div>
 
-A delightful single-page Next.js site to celebrate National Princess Day with a special surprise message, beautiful animations, and confetti!
+A delightful single-page Next.js site to celebrate a special princess with a special surprise message, beautiful animations, and confetti!
 
 ## ✨ Features
 
@@ -70,8 +70,8 @@ Edit the message content in `data/message.ts`:
 
 ```typescript
 export const messageData = {
-  title: 'Happy National Princess Day 👑',
-  subtitle: 'To my favorite princess — today, and every day.',
+  title: 'This is for my princess 👑',
+  subtitle: 'To the one who means everything to me.',
   body: `Your custom message here...`,
   // ...
 };
@@ -177,5 +177,4 @@ princess-day/
 
 ## 📝 License
 
-Made with 💕 for National Princess Day
-
+Made with 💕 for my special princess
