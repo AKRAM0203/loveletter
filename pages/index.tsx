@@ -39,15 +39,15 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title> THIS IS FOR MY PRINCESS👑</title>
+        <title>THIS IS FOR MY PRINCESS👑</title>
         <meta
           name="description"
-          content="A special surprise for National Princess Day - A delightful interactive experience with love letters, music, and memories"
+          content="A special surprise for my princess - A delightful interactive experience with love letters, music, and memories"
         />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta
           name="keywords"
-          content="National Princess Day, love letter, surprise, romantic, interactive"
+          content="This is for my princess, love letter, surprise, romantic, interactive"
         />
         <meta name="author" content="Made with 💕" />
 
@@ -58,29 +58,29 @@ export default function Home() {
 
         {/* Open Graph / Facebook */}
         <meta property="og:type" content="website" />
-        <meta property="og:title" content="Happy National Princess Day 👑" />
+        <meta property="og:title" content="This is for my Princess 👑" />
         <meta
           property="og:description"
-          content="A special surprise for National Princess Day - A delightful interactive experience with love letters, music, and memories"
+          content="A special surprise for my princess - A delightful interactive experience with love letters, music, and memories"
         />
         <meta property="og:image" content="/og-image.jpg" />
         <meta
           property="og:url"
-          content="https://national-princess-day.vercel.app"
+          content="https://happy-princess-dayy.netlify.app"
         />
 
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Happy National Princess Day 👑" />
+        <meta name="twitter:title" content="This is for my Princess 👑" />
         <meta
           name="twitter:description"
-          content="A special surprise for National Princess Day"
+          content="A special surprise for my princess"
         />
         <meta name="twitter:image" content="/og-image.jpg" />
 
         {/* Additional SEO */}
         <meta name="theme-color" content="#fff8e7" />
-        <link rel="canonical" href="https://national-princess-day.vercel.app" />
+        <link rel="canonical" href="https://happy-princess-dayy.netlify.app" />
       </Head>
 
       <main className="min-h-screen">
@@ -96,7 +96,7 @@ export default function Home() {
 
         <footer className="px-4 py-8 text-center text-text/60 relative z-50">
           <p className="text-sm">
-            This is my princess —{' '}
+            This is for my princess 👑 —{' '}
             {new Date().toLocaleDateString('en-US', {
               year: 'numeric',
               month: 'long',
@@ -104,7 +104,30 @@ export default function Home() {
             })}
           </p>
           <p className="text-xs mt-2">Made with 💕</p>
-
+          
+          {/* Share Section */}
+          <div className="mt-4 flex items-center justify-center gap-3">
+            <p className="text-xs font-semibold text-[#f04299]">Share with friends:</p>
+            <button
+              onClick={() => {
+                const url = window.location.href;
+                if (navigator.share) {
+                  navigator.share({
+                    title: 'This is for my Princess 👑',
+                    text: 'Check out this special surprise I created!',
+                    url: url,
+                  });
+                } else {
+                  navigator.clipboard.writeText(url);
+                  alert('Link copied to clipboard!');
+                }
+              }}
+              className="px-3 py-1.5 bg-[#f04299] text-white text-xs rounded-full hover:scale-105 transition-transform"
+              aria-label="Share this page"
+            >
+              📤 Share
+            </button>
+          </div>
         </footer>
       </main>
 

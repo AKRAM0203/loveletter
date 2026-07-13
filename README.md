@@ -20,6 +20,7 @@ A delightful single-page Next.js site to celebrate a special princess with a spe
 - 🔔 Toast notifications for user feedback
 - 🖼️ Photo grid for memories
 - 📋 Copy message functionality
+- 📤 Easy sharing with friends
 
 ## 🚀 Quick Start
 
